@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Library System | Feedback</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-mark">📚</div>
+  <h1>Library System</h1>
+  <div class="user-chip" id="userChip"></div>
+</header>
+
+<nav class="site-nav">
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="register.html">Register</a>
+  <a href="login.html">Login</a>
+  <a href="feedback.html" class="active">Feedback</a>
+</nav>
+
+<main>
+  <div class="container narrow">
+    <div class="card">
+      <h2 class="section-title">We'd love your feedback</h2>
+      <p class="section-sub">Tell us your comments, suggestions, or concerns.</p>
+
+      <div class="notice" id="notice"></div>
+
+      <form id="feedbackForm">
+        <div>
+          <label for="message">Your feedback</label>
+          <textarea id="message" required placeholder="What's on your mind?"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Feedback</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-bottom">© 2026 Library System. Built as a full-stack demo project.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/feedback.js"></script>
+</body>
+</html>

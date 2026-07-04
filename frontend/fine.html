@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Library System | Fine Calculator</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-mark">📚</div>
+  <h1>Library System</h1>
+  <div class="user-chip" id="userChip"></div>
+</header>
+
+<nav class="site-nav">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="search.html">Search</a>
+  <a href="return.html">Return</a>
+  <a href="fine.html" class="active">Fine</a>
+  <a href="payment.html">Payment</a>
+  <a href="feedback.html">Feedback</a>
+</nav>
+
+<main>
+  <div class="container narrow">
+    <div class="card">
+      <h2 class="section-title">Calculate a fine</h2>
+      <p class="section-sub">Late returns are charged ₹5 per day.</p>
+
+      <div class="notice" id="notice"></div>
+
+      <form id="fineForm">
+        <div>
+          <label for="dueDate">Original due date</label>
+          <input type="date" id="dueDate" required />
+        </div>
+        <div>
+          <label for="returnDate">Actual return date</label>
+          <input type="date" id="returnDate" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Calculate Fine</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-bottom">© 2026 Library System. Built as a full-stack demo project.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/fine.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Library System | Payment</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-mark">📚</div>
+  <h1>Library System</h1>
+  <div class="user-chip" id="userChip"></div>
+</header>
+
+<nav class="site-nav">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="search.html">Search</a>
+  <a href="return.html">Return</a>
+  <a href="fine.html">Fine</a>
+  <a href="payment.html" class="active">Payment</a>
+  <a href="feedback.html">Feedback</a>
+</nav>
+
+<main>
+  <div class="container narrow">
+    <div class="card">
+      <h2 class="section-title">Make a payment</h2>
+      <p class="section-sub">Settle any outstanding library fines.</p>
+
+      <div class="notice" id="notice"></div>
+
+      <form id="paymentForm">
+        <div>
+          <label for="amount">Amount (₹)</label>
+          <input type="number" id="amount" min="1" step="1" required />
+        </div>
+        <div>
+          <label for="method">Payment method</label>
+          <select id="method" required>
+            <option value="">Select a method</option>
+            <option value="UPI">UPI</option>
+            <option value="Credit/Debit Card">Credit/Debit Card</option>
+            <option value="NetBanking">NetBanking</option>
+            <option value="Cash">Cash</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Process Payment</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-bottom">© 2026 Library System. Built as a full-stack demo project.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/payment.js"></script>
+</body>
+</html>

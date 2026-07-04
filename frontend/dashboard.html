@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Library System | Dashboard</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-mark">📚</div>
+  <h1>Library System</h1>
+  <div class="user-chip" id="userChip"></div>
+</header>
+
+<nav class="site-nav">
+  <a href="dashboard.html" class="active">Dashboard</a>
+  <a href="search.html">Search</a>
+  <a href="return.html">Return</a>
+  <a href="fine.html">Fine</a>
+  <a href="payment.html">Payment</a>
+  <a href="feedback.html">Feedback</a>
+</nav>
+
+<main>
+  <div class="container">
+    <h2 class="section-title" id="welcomeHeader">Welcome back!</h2>
+    <p class="section-sub">Here's what's new in the library, and your current loans.</p>
+
+    <div class="dashboard-grid">
+      <nav class="dash-nav">
+        <a href="search.html">🔍 Search Books</a>
+        <a href="return.html">↩️ Return a Book</a>
+        <a href="fine.html">💰 Calculate Fine</a>
+        <a href="payment.html">💳 Make Payment</a>
+        <a href="feedback.html">📝 Feedback</a>
+      </nav>
+
+      <div>
+        <div class="card" style="margin-bottom: 24px;">
+          <h3 style="margin-top:0; color: var(--navy-900);">New Arrivals</h3>
+          <div class="book-list" id="arrivalsList">
+            <p class="section-sub">Loading new arrivals…</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-top:0; color: var(--navy-900);">Your Active Loans</h3>
+          <div id="loansList">
+            <p class="section-sub">Loading your loans…</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-bottom">© 2026 Library System. Built as a full-stack demo project.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

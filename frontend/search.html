@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Library System | Search</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo-mark">📚</div>
+  <h1>Library System</h1>
+  <div class="user-chip" id="userChip"></div>
+</header>
+
+<nav class="site-nav">
+  <a href="dashboard.html">Dashboard</a>
+  <a href="search.html" class="active">Search</a>
+  <a href="return.html">Return</a>
+  <a href="fine.html">Fine</a>
+  <a href="payment.html">Payment</a>
+  <a href="feedback.html">Feedback</a>
+</nav>
+
+<main>
+  <div class="container narrow">
+    <div class="card">
+      <h2 class="section-title">Search the catalog</h2>
+      <p class="section-sub">Enter a book title to check availability.</p>
+
+      <div class="notice" id="notice"></div>
+
+      <form id="searchForm">
+        <div>
+          <label for="title">Book title</label>
+          <input type="text" id="title" placeholder="e.g. Clean Code" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Search</button>
+      </form>
+
+      <div class="book-list" id="results" style="margin-top: 24px;"></div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-bottom">© 2026 Library System. Built as a full-stack demo project.</div>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/search.js"></script>
+</body>
+</html>
